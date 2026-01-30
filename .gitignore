@@ -32,7 +32,7 @@ frontend/dist-ssr/
 # =============================================================================
 
 # Generated graph (regenerate with npm run build-graph)
-backend/graph.json
+
 
 # IDE and Editor
 .vscode/
