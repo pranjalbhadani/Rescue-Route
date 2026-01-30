@@ -1,0 +1,10 @@
+# Git LFS Configuration for Large Files
+# =====================================
+# This file tells Git LFS which files to track
+
+# Track large GeoJSON data files
+data/*.geojson
+
+# Track any other large data files
+data/*.json
+*.pbf

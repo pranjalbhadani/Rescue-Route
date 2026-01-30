@@ -1,0 +1,37 @@
+{
+    "name": "smart-ambulance-routing-system",
+    "version": "1.0.0",
+    "description": "Graph-theory based routing backend for ambulance dispatch using Dijkstra and A* algorithms",
+    "main": "backend/server.js",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "scripts": {
+        "start": "node backend/server.js",
+        "build-graph": "node backend/buildGraph.js",
+        "dev": "node backend/server.js",
+        "build": "npm run build-graph",
+        "frontend:install": "cd frontend && npm install",
+        "frontend:build": "cd frontend && npm run build",
+        "frontend:dev": "cd frontend && npm run dev"
+    },
+    "keywords": [
+        "routing",
+        "dijkstra",
+        "astar",
+        "graph-theory",
+        "ambulance",
+        "gis",
+        "emergency-response"
+    ],
+    "author": "",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/YOUR_USERNAME/rescue-route.git"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2"
+    }
+}
